@@ -1,0 +1,44 @@
+{
+  "dark": {
+    "background": "#303C68",
+    "text": "#FFFCFA",
+    "sub": "#B9BBC8",
+    "divider": "#535D80"
+  },
+  "light": {
+    "background": "#FFFCFA",
+    "text": "#303C68",
+    "sub": "#666E8E",
+    "divider": "#E2E1E6"
+  },
+  "point": "#F8C8C0",
+  "map": {
+    "dark": {
+      "ground": "#303C68",
+      "water": "#242E4F",
+      "park": "#39456F",
+      "road": "#4B557B",
+      "sideA": "#3A466F",
+      "sideB": "#454F77",
+      "top": "#535D81",
+      "edge": "#5B6487",
+      "fog": "#303C68"
+    },
+    "light": {
+      "ground": "#F5F2F3",
+      "water": "#DCDBE1",
+      "park": "#EDECEE",
+      "road": "#FFFCFA",
+      "sideA": "#E0DFE4",
+      "sideB": "#EAE9EB",
+      "top": "#FAF7F6",
+      "edge": "#ECEBED",
+      "fog": "#FFFCFA"
+    }
+  },
+  "launch": {
+    "dark": "#303C68",
+    "light": "#FFFCFA"
+  },
+  "googleButtonStroke": "#747775"
+}
